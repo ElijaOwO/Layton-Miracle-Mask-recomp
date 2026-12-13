@@ -1,0 +1,33 @@
+*.3ds
+*.cia
+*.cci
+out/
+__pycache__/
+*.pyc
+build/
+*.ctrt
+*.pdb
+scratch/
+
+# --- Do not publish (copyright / third-party licenses) ---
+# Game content, data extracted from the ROM and images of it. Generated locally
+# by the tools or stored there, but never belong in the repo.
+*.3ds.bak
+*.cxi
+*.cfa
+*.bcstm
+*.bcsar
+*.moflex
+*.fa
+*.bin
+*.bmp
+tools/profiles/
+# Third-party tool without license information (local only, as a format reference)
+tools/xfsatool/
+.zigcache/
+
+# User mods and test mods generated from the user's own dump
+# (tools/modkit.py make-testmod) contain game content.
+mods/
+# Local reference data (Azahar logs contain local paths; never commit)
+reports/

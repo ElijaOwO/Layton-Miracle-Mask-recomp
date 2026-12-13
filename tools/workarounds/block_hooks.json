@@ -1,0 +1,5 @@
+{
+ "_comment": "Game-specific C lines inserted by the recompiler. Technical debt; goal: empty lists. 'hooks' = at the start of the block, 'after_call' = directly after 'bl <addr>'.",
+ "hooks": [],
+ "after_call": []
+}

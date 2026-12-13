@@ -1,0 +1,4 @@
+{
+ "_comment": "Single source for patches to the game code (code_decomp.bin). Every entry is technical debt: the goal is an empty list. Apply with: python tools/workarounds/apply.py",
+ "patches": []
+}
